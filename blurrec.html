@@ -1,0 +1,241 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Privacy Policy — BlurRec</title>
+    <meta
+      name="description"
+      content="BlurRec is a 100% local-first Chrome Extension for screen recording. Zero media uploads, zero accounts, zero telemetry."
+    />
+    <style>
+      :root {
+        --canvas: #0b0d12;
+        --surface: #12151e;
+        --elevated: #1a1f2c;
+        --accent: #3e5ba3;
+        --rec: #ef4444;
+        --ink-primary: #f1f5f9;
+        --ink-secondary: #94a3b8;
+        --ink-muted: #64748b;
+        --hairline: rgba(255, 255, 255, 0.09);
+      }
+      * {
+        box-sizing: border-box;
+      }
+      body {
+        margin: 0;
+        background: var(--canvas);
+        color: var(--ink-primary);
+        font-family: Inter, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+        line-height: 1.65;
+        -webkit-font-smoothing: antialiased;
+      }
+      .wrap {
+        max-width: 780px;
+        margin: 0 auto;
+        padding: 48px 24px 80px;
+      }
+      header {
+        padding-bottom: 24px;
+        border-bottom: 1px solid var(--hairline);
+        margin-bottom: 32px;
+      }
+      .badge {
+        display: inline-flex;
+        align-items: center;
+        gap: 8px;
+        font-family: "JetBrains Mono", ui-monospace, SFMono-Regular, Consolas, monospace;
+        font-size: 11px;
+        letter-spacing: 0.08em;
+        text-transform: uppercase;
+        color: #93c5fd;
+        background: var(--surface);
+        border: 1px solid var(--hairline);
+        padding: 4px 10px;
+        border-radius: 4px;
+        margin-bottom: 14px;
+      }
+      .dot {
+        width: 7px;
+        height: 7px;
+        border-radius: 999px;
+        background: var(--rec);
+      }
+      h1 {
+        margin: 0 0 8px;
+        font-size: 32px;
+        font-weight: 600;
+        letter-spacing: -0.025em;
+      }
+      .meta {
+        font-family: "JetBrains Mono", ui-monospace, SFMono-Regular, Consolas, monospace;
+        font-size: 12px;
+        color: var(--ink-muted);
+      }
+      .card {
+        background: var(--surface);
+        border: 1px solid var(--hairline);
+        border-radius: 8px;
+        padding: 24px 28px;
+        margin-bottom: 20px;
+      }
+      h2 {
+        margin: 0 0 12px;
+        font-size: 17px;
+        font-weight: 600;
+        color: var(--ink-primary);
+      }
+      p {
+        margin: 0 0 12px;
+        color: var(--ink-secondary);
+        font-size: 14.5px;
+      }
+      p:last-child {
+        margin-bottom: 0;
+      }
+      ul {
+        margin: 0;
+        padding-left: 20px;
+        color: var(--ink-secondary);
+        font-size: 14.5px;
+      }
+      li {
+        margin-bottom: 8px;
+      }
+      li:last-child {
+        margin-bottom: 0;
+      }
+      strong {
+        color: var(--ink-primary);
+      }
+      code {
+        font-family: "JetBrains Mono", ui-monospace, SFMono-Regular, Consolas, monospace;
+        font-size: 12.5px;
+        background: var(--elevated);
+        color: #cbd5e1;
+        padding: 2px 6px;
+        border-radius: 4px;
+        border: 1px solid var(--hairline);
+      }
+      a {
+        color: #93c5fd;
+        text-decoration: none;
+      }
+      a:hover {
+        text-decoration: underline;
+      }
+      footer {
+        margin-top: 36px;
+        padding-top: 20px;
+        border-top: 1px solid var(--hairline);
+        font-size: 12.5px;
+        color: var(--ink-muted);
+        display: flex;
+        justify-content: space-between;
+        flex-wrap: wrap;
+        gap: 12px;
+      }
+    </style>
+  </head>
+  <body>
+    <main class="wrap">
+      <header>
+        <div class="badge"><span class="dot"></span>BlurRec · 100% Local-First</div>
+        <h1>Privacy Policy</h1>
+        <div class="meta">Effective Date: November 28, 2026 · Last Updated: November 30, 2026 · Chrome Extension (Manifest V3)</div>
+      </header>
+
+      <section class="card">
+        <h2>1. Zero Media Uploads &amp; Zero Telemetry</h2>
+        <p>
+          BlurRec is engineered as a <strong>100% local-first</strong> Chrome Extension for screen
+          recording, privacy redaction, audio mixing, and local studio editing.
+        </p>
+        <ul>
+          <li>
+            <strong>On-Device Processing Only:</strong> All tab, window, screen, microphone, system
+            audio, and webcam streams are processed strictly on your device via native browser APIs
+            (<code>MediaRecorder</code>, <code>Web Audio API</code>, <code>Canvas</code>,
+            <code>WebCodecs</code>).
+          </li>
+          <li>
+            <strong>Local IndexedDB Storage:</strong> Video chunks and session metadata are stored
+            exclusively inside your browser's local <code>IndexedDB</code>. BlurRec
+            <strong>never</strong> uploads, transmits, or shares your recordings, audio, or
+            screenshots with any external server.
+          </li>
+          <li>
+            <strong>No Accounts &amp; No Tracking:</strong> No sign-up, no analytics SDKs, no
+            advertising identifiers, and no tracking pixels.
+          </li>
+        </ul>
+      </section>
+
+      <section class="card">
+        <h2>2. Chrome Extension Permissions</h2>
+        <ul>
+          <li>
+            <code>tabCapture</code> — Captures video and audio of the active browser tab only when
+            you explicitly start Tab recording.
+          </li>
+          <li>
+            <code>desktopCapture</code> — Opens Chrome's native screen/window picker only when you
+            explicitly start Window or Screen recording.
+          </li>
+          <li>
+            <code>offscreen</code> — Hosts the Manifest V3 Offscreen Document so recording and audio
+            mixing continue reliably while the popup is closed.
+          </li>
+          <li>
+            <code>storage</code> — Stores recording preferences, active session state
+            (<code>storage.session</code>), and optional offline Pro license receipt
+            (<code>storage.local</code>).
+          </li>
+          <li>
+            <code>activeTab</code> — Displays the CSS-isolated Shadow DOM Floating HUD, Click-to-Blur
+            redaction picker, and Live Annotation overlay on the active tab you choose to record.
+          </li>
+          <li>
+            <code>unlimitedStorage</code> — Enables <code>IndexedDB</code> to store large local
+            video chunks for 60+ minute recordings and real-time crash recovery.
+          </li>
+        </ul>
+      </section>
+
+      <section class="card">
+        <h2>3. Optional BlurRec Pro License Verification</h2>
+        <p>
+          All free features operate <strong>100% offline</strong> with zero network connections. If
+          you choose to activate a <strong>BlurRec Pro</strong> license key, the extension sends
+          only your license key and a non-identifying device instance label to Lemon Squeezy
+          (<code>https://api.lemonsqueezy.com/v1/licenses/*</code>) to verify purchase validity.
+        </p>
+        <p>
+          The activation receipt is cached locally in <code>chrome.storage.local</code> so Pro
+          features continue working offline, with silent background re-validation at most once every
+          14 days when online. No media or browsing data is ever transmitted.
+        </p>
+      </section>
+
+      <section class="card">
+        <h2>4. Data Retention &amp; Deletion</h2>
+        <ul>
+          <li>
+            Deleting any recording inside <strong>BlurRec Studio</strong> immediately deletes both
+            its metadata and all binary video chunks from local <code>IndexedDB</code>.
+          </li>
+          <li>
+            Uninstalling BlurRec removes all locally stored recordings and preferences from your
+            Chrome profile.
+          </li>
+        </ul>
+      </section>
+
+      <footer>
+        <span>BlurRec — Local Screen Recorder</span>
+        <span>Contact: <a href="mailto:conghiep1810@gmail.com">conghiep1810@gmail.com</a></span>
+      </footer>
+    </main>
+  </body>
+</html>

@@ -9,6 +9,7 @@ This repository hosts official Privacy Policies for browser extensions and tools
 | **BlurRec — Local Screen Recorder** | Chrome Web Store | [📄 View Policy (blurrec.md)](./blurrec.md) |
 | **Table Snap** | Chrome Web Store | [📄 View Policy (tablesnap.md)](./tablesnap.md) |
 | **B2R (Backlog to Redmine)** | Chrome Web Store | [📄 View Policy (PRIVACY_POLICY.md)](./PRIVACY_POLICY.md) |
+| **Reelday** | Local CLI | [📄 View Policy (reelday-privacy.md)](./reelday-privacy.md) |
 
 ## 📜 Terms of Service
 

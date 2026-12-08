@@ -10,6 +10,10 @@ This repository hosts official Privacy Policies for browser extensions and tools
 | **Table Snap** | Chrome Web Store | [📄 View Policy (tablesnap.md)](./tablesnap.md) |
 | **B2R (Backlog to Redmine)** | Chrome Web Store | [📄 View Policy (PRIVACY_POLICY.md)](./PRIVACY_POLICY.md) |
 
+## 📜 Terms of Service
+
+- **Reelday** — [📄 View Terms (reelday-terms.md)](./reelday-terms.md)
+
 ---
 
 ## 🔒 Commitment to Privacy
